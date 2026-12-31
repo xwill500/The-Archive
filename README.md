@@ -36,3 +36,6 @@ node tests/browser.cjs
 # CHROMIUM_PATH=/path/to/chromium node tests/browser.cjs   # alternative
 ```
 Tested here: model tests pass and JS parses; browser workflow not run successfully due to missing browser binary. 
+
+## v0.2.0 organization update
+The Activity Center is accessible from the Home clock icon or Settings; entry revision history is accessible from the document clock icon or entry action menu. Edits are grouped within a 60-second interval with before/after block data; no retrospective history is available. Restoring content creates a new revision but does not move the entry or restore attachment bytes. Global tags and aliases, shortcuts, dynamic folders, reference blocks and backlinks are available. Inline @ autocomplete, rich live embeds, scoped collection tags, remote synchronization and security remain later work. The relation graph is not exposed.
