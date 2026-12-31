@@ -1,5 +1,5 @@
-const CACHE='the-archive-shell-v0.2.0-r2';
-const assets=['./','./index.html','./styles.css?v=020','./manifest.webmanifest','./js/app.js?v=020','./js/model.js?v=020','./js/history.js?v=020','./js/store.js?v=020','./js/icons.js?v=020','./js/editor.js?v=020','./assets/icon-192.png','./assets/icon-512.png'];
+const CACHE='the-archive-shell-v0.3.0';
+const assets=['./','./index.html','./styles.css?v=030','./manifest.webmanifest','./js/app.js?v=030','./js/model.js?v=030','./js/history.js?v=030','./js/store.js?v=030','./js/icons.js?v=030','./js/editor.js?v=030','./js/sync.js?v=030','./js/permissions.js?v=030','./assets/icon-192.png','./assets/icon-512.png'];
 self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(assets))));
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k.startsWith('the-archive-shell-')&&k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
 self.addEventListener('fetch',e=>{const u=new URL(e.request.url);if(e.request.method!=='GET'||u.origin!==location.origin)return;if(e.request.mode==='navigate'){e.respondWith(fetch(e.request).catch(()=>caches.match('./index.html')));return}if(assets.some(a=>new URL(a,self.registration.scope).href===u.href))e.respondWith(caches.match(e.request).then(r=>r||fetch(e.request)))});

@@ -1,6 +1,6 @@
 # The Archive — Master Product Specification
 **Baseline:** 1.0 design specification · 31 December 2026  
-**Product owner:** Archive owner · **Development partner:** Kronos  
+**Product owner:** William · **Development partner:** Kronos  
 **Status:** 75/75 questionnaire decisions addressed; implementation not yet started.  
 **Target:** An installable, local-first personal organization and knowledge system, with authorized ChatGPT and Dot access. This is the baseline source of truth; future changes should be recorded explicitly.
 

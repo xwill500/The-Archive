@@ -13,3 +13,11 @@
 - Added stable shortcuts, global tags, aliases, dynamic folder filters, reference blocks with optional live text previews and backlinks. Relationship edge model is not exposed.
 - Migrates schema 1 to schema 2 without altering existing content. History starts with this version, no retrospective edits inferred.
 - Known limitations: no remote synchronization, AI attribution, folder locks, attachment version restoration, inline @ autocomplete or rich live embeddings. Section references target heading blocks; global tags only. Activity UI shows latest 500; no retention implemented.
+
+## 0.3.0 — Connectivity preview
+- Added owner-only HTTP gateway prototype with token authentication, origin allowlist, revision preconditions and atomic snapshot replacement; no gateway is deployed.
+- Added provider-independent three-way merge and HTTP adapter; independent item/block field edits merge, competing changes preserve both snapshots and stop synchronization.
+- Added future AI permission policy (default private; ancestor restrictions; explicit write intent; approved bulk/retire/trash; no permanent deletion). This is a tested policy foundation, not live AI access.
+- Added Settings → Connectivity → Test sync with sample data. The sample runs locally and does not inspect the owner's Archive.
+- Fixed revision and section link selectors. No data schema change.
+- All existing local data remains in IndexedDB. Live pairing, persistent queue/checkpoint integration, conflict resolution UI, attachments, backups, encryption, remote hosting and security review remain prerequisites to a production connection.

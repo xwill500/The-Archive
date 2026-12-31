@@ -1,0 +1,6 @@
+.env
+.env.*
+*.archive-data.json
+*.archive-data.json.*.tmp
+private-data/
+node_modules/

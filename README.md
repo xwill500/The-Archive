@@ -39,3 +39,6 @@ Tested here: model tests pass and JS parses; browser workflow not run successful
 
 ## v0.2.0 organization update
 The Activity Center is accessible from the Home clock icon or Settings; entry revision history is accessible from the document clock icon or entry action menu. Edits are grouped within a 60-second interval with before/after block data; no retrospective history is available. Restoring content creates a new revision but does not move the entry or restore attachment bytes. Global tags and aliases, shortcuts, dynamic folders, reference blocks and backlinks are available. Inline @ autocomplete, rich live embeds, scoped collection tags, remote synchronization and security remain later work. The relation graph is not exposed.
+
+## v0.3.0 connectivity preview
+Settings → Connectivity has a local synthetic test; real user data is **not** synchronized. See [Connectivity](docs/CONNECTIVITY.md) for the owner-only gateway, merge protocol, tested AI permission policy and launch gates. The authenticated gateway has been exercised with two synthetic clients in automated tests, not deployed to an external host. Existing local data and schema are unchanged.
