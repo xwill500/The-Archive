@@ -45,3 +45,5 @@ Settings → Connectivity has a local synthetic test; real user data is **not** 
 
 ### Connected Archive migration preview
 In Settings, create an encrypted transfer, copy the separate key, and download the transfer file. Open the private Archive using the Settings link, select Import encrypted transfer, and review before confirming. No data is uploaded by this original app. Do not migrate sensitive or irreplaceable data until production privacy, security, and backup safeguards are ready. Attachments are not supported.
+
+Normal online launches now open the private connected Archive. To bypass the launcher, open https://xwill500.github.io/The-Archive/?local=1 on the original device/browser. Offline launches continue to use local storage. iOS may open a separate browser when navigating between origins.

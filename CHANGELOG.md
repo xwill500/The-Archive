@@ -26,3 +26,7 @@
 - Create an AES-GCM encrypted one-time transfer of local entries and history, with a separate key.
 - Original entries remain local and unchanged. Import requires explicit confirmation on the private gateway.
 - Attachment transfer and general export remain unavailable; private preview size limits apply.
+
+## 0.3.2 — Connected Archive launcher
+- Normal online launches automatically open the connected owner-only Archive.
+- Open `?local=1` to use the original local Archive or launch offline. Original storage and transfer controls are unchanged. No original entries are uploaded by the redirect.

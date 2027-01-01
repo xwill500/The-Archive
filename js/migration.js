@@ -1,5 +1,5 @@
 // One-way migration format. The generated key never enters the transfer file or a network request.
-import {validateArchive,mergeArchives} from './sync.js?v=031';
+import {validateArchive,mergeArchives} from './sync.js?v=032';
 const FORMAT='the-archive-migration-v1',MAX=500000;
 const encoder=new TextEncoder(),decoder=new TextDecoder();
 const b64=a=>{let s='';for(let i=0;i<a.length;i+=8192)s+=String.fromCharCode(...a.subarray(i,i+8192));return btoa(s)};
