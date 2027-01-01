@@ -21,3 +21,8 @@
 - Added Settings → Connectivity → Test sync with sample data. The sample runs locally and does not inspect the owner's Archive.
 - Fixed revision and section link selectors. No data schema change.
 - All existing local data remains in IndexedDB. Live pairing, persistent queue/checkpoint integration, conflict resolution UI, attachments, backups, encryption, remote hosting and security review remain prerequisites to a production connection.
+
+## 0.3.1 — Protected transfer
+- Create an AES-GCM encrypted one-time transfer of local entries and history, with a separate key.
+- Original entries remain local and unchanged. Import requires explicit confirmation on the private gateway.
+- Attachment transfer and general export remain unavailable; private preview size limits apply.

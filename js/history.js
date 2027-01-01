@@ -1,4 +1,4 @@
-import {uid,now,types,get,effective} from './model.js?v=030';
+import {uid,now,types,get,effective} from './model.js?v=031';
 const contentKeys=['title','description','blocks','rows','url','tags','aliases','refs','properties'];
 const eq=(a,b)=>JSON.stringify(a)===JSON.stringify(b);
 export function snapshot(x){

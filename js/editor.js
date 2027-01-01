@@ -1,5 +1,5 @@
-import {uid} from './model.js?v=030';
-import {icon} from './icons.js?v=030';
+import {uid} from './model.js?v=031';
+import {icon} from './icons.js?v=031';
 export const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 export function safeURL(s){try{const u=new URL(s);return ['http:','https:','mailto:'].includes(u.protocol)?u.href:''}catch{return ''}}
 export function sanitize(html){const d=document.createElement('template');d.innerHTML=html;const allowed=new Set(['B','STRONG','I','EM','U','S','STRIKE','BR','P','DIV','UL','OL','LI','CODE','A','H1','H2','H3','BLOCKQUOTE','PRE']);function visit(node){for(const el of [...node.childNodes]){if(el.nodeType===3)continue;if(el.nodeType!==1){el.remove();continue}if(['SCRIPT','STYLE','IFRAME','OBJECT','SVG','MATH','IMG'].includes(el.tagName)){el.remove();continue}visit(el);if(!allowed.has(el.tagName)){el.replaceWith(...el.childNodes);continue}const href=el.tagName==='A'?safeURL(el.getAttribute('href')):'';for(const a of [...el.attributes])el.removeAttribute(a.name);if(href){el.setAttribute('href',href);el.setAttribute('target','_blank');el.setAttribute('rel','noopener noreferrer')}}}visit(d.content);return d.innerHTML}

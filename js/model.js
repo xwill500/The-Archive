@@ -1,4 +1,4 @@
-export const VERSION='0.3.0', SCHEMA=2, INBOX='inbox';
+export const VERSION='0.3.1', SCHEMA=2, INBOX='inbox';
 export const types=['document','checklist','table','bookmark','file'];
 export const uid=()=>globalThis.crypto.randomUUID();
 export const now=()=>new Date().toISOString();

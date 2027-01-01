@@ -42,3 +42,6 @@ The Activity Center is accessible from the Home clock icon or Settings; entry re
 
 ## v0.3.0 connectivity preview
 Settings → Connectivity has a local synthetic test; real user data is **not** synchronized. See [Connectivity](docs/CONNECTIVITY.md) for the owner-only gateway, merge protocol, tested AI permission policy and launch gates. The authenticated gateway has been exercised with two synthetic clients in automated tests, not deployed to an external host. Existing local data and schema are unchanged.
+
+### Connected Archive migration preview
+In Settings, create an encrypted transfer, copy the separate key, and download the transfer file. Open the private Archive using the Settings link, select Import encrypted transfer, and review before confirming. No data is uploaded by this original app. Do not migrate sensitive or irreplaceable data until production privacy, security, and backup safeguards are ready. Attachments are not supported.
